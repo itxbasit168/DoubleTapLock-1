@@ -1,0 +1,4 @@
+<resources>
+    <string name="app_name">Double Tap Lock</string>
+    <string name="service_description">Double tap se screen off aur on karta hai. Yeh screen ka content nahi parhta.</string>
+</resources>
